@@ -1,0 +1,5 @@
+^.*\.Rproj$
+^\.Rproj\.user$
+^run\.bat$
+^run_launcher\.R$
+^kitflag_log\.txt$

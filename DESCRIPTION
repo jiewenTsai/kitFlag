@@ -1,0 +1,21 @@
+Package: kitFlag
+Title: KIT Unreasonable Value Flagging Tool
+Version: 0.1.0
+Authors@R: person("KIT", "Flag Tool", email = "kit@example.com", role = c("aut", "cre"))
+Description: Shiny application for flagging unreasonable values in survey data.
+ Supports uploading CSV/SAV files, interactively managing a flag table
+ (ID | variable | action | note), exporting a T/F matrix, and producing
+ a cleaned dataset with flagged cells replaced by NA. Launch with run_kitflag().
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+Imports:
+    bslib,
+    dplyr,
+    DT,
+    haven,
+    readr,
+    shiny,
+    tibble,
+    tools
+Config/roxygen2/version: 8.0.0
